@@ -23,7 +23,7 @@
           "cwe": {
             "id": 78,
             "name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
-            "href": "https://api.veracode.com/appsec/v1/cwes/78"
+            "href": "https://api-agora-stage-103.stage.veracode.io/appsec/v1/cwes/78"
           },
           "file_path": "com/scalesec/vulnado/Cowsay.java",
           "file_name": "Cowsay.java",
@@ -32,7 +32,7 @@
           "finding_category": {
             "id": 18,
             "name": "Command or Argument Injection",
-            "href": "https://api.veracode.com/appsec/v1/categories/18"
+            "href": "https://api-agora-stage-103.stage.veracode.io/appsec/v1/categories/18"
           },
           "procedure": "com.scalesec.vulnado.Cowsay.run",
           "exploitability": 0,
@@ -63,7 +63,7 @@
           "cwe": {
             "id": 89,
             "name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
-            "href": "https://api.veracode.com/appsec/v1/cwes/89"
+            "href": "https://api-agora-stage-103.stage.veracode.io/appsec/v1/cwes/89"
           },
           "file_path": "com/scalesec/vulnado/User.java",
           "file_name": "User.java",
@@ -72,7 +72,7 @@
           "finding_category": {
             "id": 19,
             "name": "SQL Injection",
-            "href": "https://api.veracode.com/appsec/v1/categories/19"
+            "href": "https://api-agora-stage-103.stage.veracode.io/appsec/v1/categories/19"
           },
           "procedure": "com.scalesec.vulnado.User.fetch",
           "exploitability": 0,
@@ -85,14 +85,14 @@
   },
   "_links": {
     "self": {
-      "href": "https://api.veracode.com/appsec/v2/applications/57cbf3e6-4511-4a1a-9209-ea2c900c26af/findings?violates_policy=true{&context,severity,severity_gte,cwe,finding_category,cvss,cvss_gte,cve,include_annot,new,include_exp_date,mitigated_after,sca_scan_mode,sca_dep_mode,scan_type}",
+      "href": "https://api-agora-stage-103.stage.veracode.io/appsec/v2/applications/57cbf3e6-4511-4a1a-9209-ea2c900c26af/findings?violates_policy=true{&context,severity,severity_gte,cwe,finding_category,cvss,cvss_gte,cve,include_annot,new,include_exp_date,mitigated_after,sca_scan_mode,sca_dep_mode,scan_type}",
       "templated": true
     },
     "application": {
-      "href": "https://api.veracode.com/appsec/v1/applications/57cbf3e6-4511-4a1a-9209-ea2c900c26af"
+      "href": "https://api-agora-stage-103.stage.veracode.io/appsec/v1/applications/57cbf3e6-4511-4a1a-9209-ea2c900c26af"
     },
     "sca": {
-      "href": "https://api.veracode.com/appsec/v2/applications/57cbf3e6-4511-4a1a-9209-ea2c900c26af/findings?violates_policy=true&scan_type=SCA{&context,severity,severity_gte,cwe,finding_category,cvss,cvss_gte,cve,include_annot,new,include_exp_date,mitigated_after,sca_scan_mode,sca_dep_mode}",
+      "href": "https://api-agora-stage-103.stage.veracode.io/appsec/v2/applications/57cbf3e6-4511-4a1a-9209-ea2c900c26af/findings?violates_policy=true&scan_type=SCA{&context,severity,severity_gte,cwe,finding_category,cvss,cvss_gte,cve,include_annot,new,include_exp_date,mitigated_after,sca_scan_mode,sca_dep_mode}",
       "templated": true
     }
   },
